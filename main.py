@@ -1,5 +1,7 @@
 import os
 
+# Revision: swapped a generic dream-work setup for the answered
+# inbox, which makes the unpaid-overtime punchline specific.
 ENTRY = (
     "I dreamed I answered every email at work, so actually waking up "
     "felt like unpaid overtime."
